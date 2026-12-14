@@ -18,9 +18,12 @@ export interface ExperienceItem {
   url: string;
 }
 
+export type SocialIconName =
+  "facebook" | "x" | "linkedin" | "youtube" | "instagram" | "github" | "email";
+
 export interface Contact {
   href: string;
-  src: string;
+  icon: SocialIconName;
   alt: string;
 }
 
@@ -587,37 +590,37 @@ export const events: ExperienceItem[] = [
 export const contacts: Contact[] = [
   {
     href: "https://www.facebook.com/marcus.natrielli/",
-    src: "https://img.icons8.com/color/96/000000/facebook-circled--v1.png",
+    icon: "facebook",
     alt: "Facebook",
   },
   {
-    href: "https://twitter.com/MarcusNatrielli",
-    src: "https://img.icons8.com/color/96/000000/twitter-circled--v1.png",
-    alt: "Twitter",
+    href: "https://x.com/MarcusNatrielli",
+    icon: "x",
+    alt: "X",
   },
   {
     href: "https://www.linkedin.com/in/marcus-natrielli/",
-    src: "https://img.icons8.com/color/96/000000/linkedin-circled--v1.png",
+    icon: "linkedin",
     alt: "LinkedIn",
   },
   {
     href: "https://www.youtube.com/channel/UCZNG7XNAtaVwst0BTzxiHCQ",
-    src: "https://img.icons8.com/color/96/000000/youtube-squared.png",
+    icon: "youtube",
     alt: "Youtube",
   },
   {
     href: "https://www.instagram.com/marcusnatrielli/",
-    src: "https://img.icons8.com/fluency/96/000000/instagram-new.png",
+    icon: "instagram",
     alt: "Instagram",
   },
   {
     href: "https://github.com/InfiniteMarcus",
-    src: "https://img.icons8.com/color/96/000000/github.png",
+    icon: "github",
     alt: "GitHub",
   },
   {
     href: "mailto:marcus.natrielli@outlook.com",
-    src: "https://img.icons8.com/fluency/96/000000/email-open.png",
+    icon: "email",
     alt: "E-mail",
   },
 ];

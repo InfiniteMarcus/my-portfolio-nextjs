@@ -1,5 +1,23 @@
 import { ReactNode } from "react";
 
+function isSafeHref(url: string): boolean {
+  const trimmed = url.trim();
+  if (trimmed.startsWith("/") && !trimmed.startsWith("//")) {
+    return true;
+  }
+
+  try {
+    const parsed = new URL(trimmed);
+    return (
+      parsed.protocol === "https:" ||
+      parsed.protocol === "http:" ||
+      parsed.protocol === "mailto:"
+    );
+  } catch {
+    return false;
+  }
+}
+
 /**
  * Parses a simple markdown-like syntax into React elements.
  *
@@ -31,17 +49,21 @@ export function parseRichText(text: string): ReactNode[] {
       );
     } else if (match[2] !== undefined && match[3] !== undefined) {
       // [text](url) match
-      result.push(
-        <a
-          key={`rich-${keyIndex++}`}
-          href={match[3]}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="underline hover:text-brand-primary transition-colors"
-        >
-          {match[2]}
-        </a>,
-      );
+      if (isSafeHref(match[3])) {
+        result.push(
+          <a
+            key={`rich-${keyIndex++}`}
+            href={match[3]}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-brand-primary transition-colors"
+          >
+            {match[2]}
+          </a>,
+        );
+      } else {
+        result.push(match[2]);
+      }
     }
 
     lastIndex = match.index + match[0].length;

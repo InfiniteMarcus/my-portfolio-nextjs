@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useState, ChangeEvent } from "react";
-import { getUserLocale, setUserLocale } from "../../services/locale";
+import { useState, ChangeEvent } from "react";
+import { useLocale } from "next-intl";
+import { setUserLocale } from "../../services/locale";
 import { Locale } from "../../types";
-import { DEFAULT_LOCALE } from "../../config";
 
 const locales = [
   {
@@ -17,15 +17,8 @@ const locales = [
 ];
 
 const LanguageSwitcher = () => {
-  const [locale, setLocale] = useState<Locale>(DEFAULT_LOCALE);
-
-  useEffect(() => {
-    getUserLocale().then((cookieLocale) => {
-      if (cookieLocale) {
-        setLocale(cookieLocale as Locale);
-      }
-    });
-  }, []);
+  const currentLocale = useLocale() as Locale;
+  const [locale, setLocale] = useState<Locale>(currentLocale);
 
   const handleChange = (e: ChangeEvent<HTMLSelectElement>) => {
     const newLocale = e.target.value as Locale;

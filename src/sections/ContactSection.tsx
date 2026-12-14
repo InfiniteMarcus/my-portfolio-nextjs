@@ -13,7 +13,7 @@ export const ContactSection = async () => {
         {contacts.map((contact, index) => (
           <Icon
             href={contact.href}
-            src={contact.src}
+            icon={contact.icon}
             alt={contact.alt}
             key={`contact-${index}`}
           />
@@ -26,14 +26,6 @@ export const ContactSection = async () => {
           <span className="font-semibold text-white">infinitemarcus</span>
         </p>
       </div>
-      <a
-        className="text-lg sm:text-xl text-white/80 hover:text-brand-primary underline transition-colors"
-        target="_blank"
-        rel="noopener noreferrer"
-        href="https://icons8.com/"
-      >
-        {t("Icons by")} Icons8
-      </a>
     </Container>
   );
 };

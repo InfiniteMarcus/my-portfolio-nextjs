@@ -12,10 +12,11 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "next": "^15.5",
+    "next": "^15.5.29",
     "next-intl": "^4.3",
-    "react": "^19.1",
-    "react-dom": "^19.1"
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9",
+    "react-icons": "^5.7.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.31.0",
