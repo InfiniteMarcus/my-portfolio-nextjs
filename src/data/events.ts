@@ -30,6 +30,8 @@ export const eventAppearances: EventAppearance[] = [
       pt: "Apresentador em evento presencial em São Paulo.",
       en: "In-person event host in São Paulo.",
     },
+    url: "https://drive.google.com/file/d/1Drnu-NdFJf2OzpelXLTVwsId_rJAy1a9/view",
+    actionType: "credential",
   },
   {
     id: "307-conf-2026",
@@ -258,7 +260,7 @@ export const eventAppearances: EventAppearance[] = [
       pt: "Apresentador em evento presencial em São Paulo.",
       en: "In-person event host in São Paulo.",
     },
-    url: "https://drive.google.com/file/d/1Drnu-NdFJf2OzpelXLTVwsId_rJAy1a9/view",
+    url: "https://drive.google.com/file/d/1sXyveFr4wwQsp0IFC9YlxvKUpItpd_ih/view?usp=sharing",
     actionType: "credential",
   },
   {
