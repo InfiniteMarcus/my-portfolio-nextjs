@@ -31,6 +31,7 @@ export default defineConfig([
           endOfLine: "auto",
         },
       ],
+      "no-unused-vars": "off",
       ...nextPlugin.configs.recommended.rules,
       ...nextPlugin.configs["core-web-vitals"].rules,
     },

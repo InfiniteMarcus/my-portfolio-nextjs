@@ -1,60 +1,121 @@
 {
-  "General": {
-    "Previous": "Previous",
-    "Next": "Next"
+  "Metadata": {
+    "Title": "Marcus Natrielli | Software Engineer",
+    "Description": "Portfolio of Marcus Vinícius Natrielli Garcia — Fullstack & Backend Software Engineer specializing in TypeScript, Node.js, React, Next.js, and AWS. Founder of Projeto Hanna and tech speaker."
   },
   "Header": {
-    "About me": "About me",
     "Projects": "Projects",
+    "Experience": "Experience",
+    "Events": "Events",
     "Skills": "Skills",
     "Contact": "Contact",
-    "Experience": "Experience",
-    "Resume": "Resume",
-    "Images alt": {
-      "Logo": "Red logo with the name Marcus Natrielli in white"
+    "LogoAlt": "Marcus Natrielli portfolio logo",
+    "OpenMenu": "Open navigation menu",
+    "CloseMenu": "Close navigation menu",
+    "SkipToContent": "Skip to main content",
+    "LanguageLabel": "Select language",
+    "MainNav": "Main navigation"
+  },
+  "Hero": {
+    "Eyebrow": "01 // ABOUT ME",
+    "Title": "Marcus Natrielli",
+    "Subtitle": "I build scalable systems with **TypeScript, Node.js, React, and AWS** — and lead tech communities and conference talks.",
+    "Description": "Over 5 years building production applications, APIs, and serverless architectures, alongside founding [@Projeto_Hanna](https://linktr.ee/projeto_hanna) and speaking at events such as Campus Party, TDC, and RoadSec.",
+    "PhotoAlt": "Profile photo of Marcus Natrielli",
+    "CtaProjects": "View projects",
+    "CtaResume": "Resume (EN)",
+    "CtaResumePt": "Currículo (PT)",
+    "Metrics": {
+      "ExperienceValue": "5+ years",
+      "ExperienceLabel": "Software Engineer",
+      "EventsValue": "30+",
+      "EventsLabel": "Events & Talks",
+      "CommunityValue": "7+ years",
+      "CommunityLabel": "Community leader"
     }
   },
-  "Home": {
-    "Images alt": {
-      "Photo": "Photo of person holding a microphone"
-    },
-    "Portuguese": "Portuguese",
-    "English": "English",
-    "Download in PDF": "Download in PDF",
-    "Icons by": "Icons by",
-    "About me": {
-      "Title": "About me",
-      "Paragraph1": "I am a **Software Engineer** with over 4 years of experience building scalable systems with technologies such as Node.js, React, TypeScript, and AWS.",
-      "Paragraph2": "Additionally, I have experience with **tech communities** and **content production**. I am the founder of [@Projeto_Hanna](https://linktr.ee/projeto_hanna) and a speaker in my spare time."
-    },
-    "Projects": {
-      "Title": "Projects",
-      "Paragraph": "Highlights of important practical applications in my career"
-    },
-    "Skills": {
-      "Title": "Skills",
-      "Paragraph": "Languages, technologies, frameworks, libraries and other skills that I use most on a daily basis as a programmer"
-    },
-    "Contact": "Contact",
-    "Experience": {
-      "Title": "Experience",
-      "Works": {
-        "Description": "Work experiences I had"
-      },
-      "Courses": {
-        "Description": "Important courses and degrees I took"
-      },
-      "Talks": {
-        "Description": "Some talks I presented"
-      },
-      "Events": {
-        "Description": "Events I organized"
-      }
-    },
-    "Resume": "Resume"
+  "Projects": {
+    "Eyebrow": "02 // PROJECTS",
+    "Title": "Featured Projects",
+    "Subtitle": "Production applications, community ecosystems, and software tools that reflect my hands-on engineering work.",
+    "ViewAll": "View all projects",
+    "Demo": "Visit",
+    "Code": "GitHub",
+    "Details": "Details",
+    "CloseModal": "Close project details",
+    "StackLabel": "Tech Stack",
+    "Page": {
+      "BreadcrumbHome": "Home",
+      "BreadcrumbCurrent": "Projects",
+      "Title": "All Projects",
+      "Subtitle": "Production applications, community ecosystems, and software tools that reflect my hands-on engineering work.",
+      "SearchPlaceholder": "Search projects...",
+      "AllCategories": "All",
+      "EmptyState": "No projects match the selected filters.",
+      "ClearFilters": "Clear filters"
+    }
   },
-  "Footer": {
-    "Made with": "Made with",
-    "by": "by"
+  "Experience": {
+    "Eyebrow": "03 // CAREER",
+    "Title": "Experience & Education",
+    "Subtitle": "My journey in tech, investing in my education, building digital solutions, and leading community initiatives.",
+    "WorkTitle": "Work Experience",
+    "EducationTitle": "Education & Certifications",
+    "ViewCertificate": "View certificate",
+    "ExpandDetails": "Show details",
+    "CollapseDetails": "Hide details"
+  },
+  "Events": {
+    "Eyebrow": "04 // COMMUNITY & STAGE",
+    "Title": "Talks & Events",
+    "Subtitle": "Appearances as a speaker, stage host, and organizer at technology and security conferences, as well as community events.",
+    "ViewAll": "Explore all appearances",
+    "RoleLabels": {
+      "speaker": "Speaker",
+      "host": "Host",
+      "organizer": "Organizer"
+    },
+    "ActionLabels": {
+      "video": "Watch",
+      "slides": "View slides",
+      "post": "View post",
+      "event": "View event",
+      "credential": "View credential"
+    },
+    "Page": {
+      "BreadcrumbHome": "Home",
+      "BreadcrumbCurrent": "Events & Talks",
+      "Title": "Talks, Hosting & Events",
+      "Subtitle": "Appearances as a speaker, stage host, and organizer at technology and security conferences, as well as community events.",
+      "SearchPlaceholder": "Search events...",
+      "AllRoles": "All",
+      "EmptyState": "No appearances match the selected filters.",
+      "ClearFilters": "Clear filters"
+    }
+  },
+  "Skills": {
+    "Eyebrow": "05 // TECH STACK",
+    "Title": "Skills",
+    "Subtitle": "Technologies, tools, and platforms I use in my daily work with software and systems.",
+    "CoreLabel": "Core Stack"
+  },
+  "Contact": {
+    "Eyebrow": "06 // CONTACT & RESUME",
+    "Title": "Let's connect",
+    "Subtitle": "Open to software engineering opportunities, event invitations, and discussing new ideas and projects.",
+    "ResumeTitle": "Resume",
+    "DownloadPt": "Download Resume (Portuguese)",
+    "DownloadEn": "Download Resume (English)",
+    "DirectContact": "Contact Channels",
+    "Copy": "Copy",
+    "CopyEmail": "Copy email",
+    "CopyDiscord": "Copy Discord",
+    "Copied": "Copied!"
+  },
+  "NotFound": {
+    "Eyebrow": "ERROR 404",
+    "Title": "Page not found",
+    "Description": "The page you are looking for does not exist or has been moved.",
+    "BackHome": "Back to home"
   }
 }

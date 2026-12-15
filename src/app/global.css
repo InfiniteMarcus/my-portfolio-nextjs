@@ -3,37 +3,48 @@
 @tailwind utilities;
 
 :root {
-  --primaryBg: #1a1a1a;
-  --primaryColor: #ab0000;
-  --secondaryColor: #7a0000;
+  --bg-canvas: #0c0c0e;
+  --bg-surface: #141418;
+  --brand-primary: #dc2626;
+  --brand-secondary: #991b1b;
 }
 
 html {
   scroll-behavior: smooth;
-  color: #ffffff;
+  color: #f4f4f5;
+  background-color: var(--bg-canvas);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
-  background-color: var(--primaryBg);
-  background-image: url("/images/simple_dashed.png");
-  background-repeat: repeat;
-  background-position: center;
+  background-color: var(--bg-canvas);
   min-height: 100vh;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: rgba(220, 38, 38, 0.35);
+  color: #ffffff;
 }
 
 ::-webkit-scrollbar {
-  width: 12px;
+  width: 10px;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--secondaryColor);
-  border-radius: 5px;
+  background: var(--brand-secondary);
+  border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-track-piece {
-  background: var(--primaryBg);
+  background: var(--bg-canvas);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--primaryColor);
+  background: var(--brand-primary);
 }

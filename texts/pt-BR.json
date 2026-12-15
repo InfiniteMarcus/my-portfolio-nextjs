@@ -1,60 +1,121 @@
 {
-  "General": {
-    "Previous": "Anterior",
-    "Next": "Próximo"
+  "Metadata": {
+    "Title": "Marcus Natrielli | Engenheiro de Software",
+    "Description": "Portfólio de Marcus Vinícius Natrielli Garcia — Engenheiro de Software Fullstack & Backend especializado em TypeScript, Node.js, React, Next.js e AWS. Fundador do Projeto Hanna e palestrante."
   },
   "Header": {
-    "About me": "Sobre mim",
     "Projects": "Projetos",
+    "Experience": "Experiência",
+    "Events": "Eventos",
     "Skills": "Habilidades",
     "Contact": "Contato",
-    "Experience": "Experiência",
-    "Resume": "Currículo",
-    "Images alt": {
-      "Logo": "Logo vermelha com com o nome Marcus Natrielli em branco"
+    "LogoAlt": "Logo do portfólio de Marcus Natrielli",
+    "OpenMenu": "Abrir menu de navegação",
+    "CloseMenu": "Fechar menu de navegação",
+    "SkipToContent": "Pular para o conteúdo principal",
+    "LanguageLabel": "Selecionar idioma",
+    "MainNav": "Navegação principal"
+  },
+  "Hero": {
+    "Eyebrow": "01 // SOBRE MIM",
+    "Title": "Marcus Natrielli",
+    "Subtitle": "Construo sistemas escaláveis em **TypeScript, Node.js, React e AWS** — e lidero comunidades e palestras na área de tecnologia.",
+    "Description": "Mais de 5 anos desenvolvendo aplicações em produção, APIs e arquiteturas serverless, além de fundar o [@Projeto_Hanna](https://linktr.ee/projeto_hanna) e palestrar em eventos como Campus Party, TDC e RoadSec.",
+    "PhotoAlt": "Foto de perfil de Marcus Natrielli",
+    "CtaProjects": "Ver projetos",
+    "CtaResume": "Currículo (PT)",
+    "CtaResumeEn": "Resume (EN)",
+    "Metrics": {
+      "ExperienceValue": "5+ anos",
+      "ExperienceLabel": "Engenheiro de Software",
+      "EventsValue": "30+",
+      "EventsLabel": "Eventos & Palestras",
+      "CommunityValue": "7+ anos",
+      "CommunityLabel": "Líder de comunidades"
     }
   },
-  "Home": {
-    "Images alt": {
-      "Photo": "Foto de pessoa segurando um microfone"
-    },
-    "Portuguese": "Português",
-    "English": "Inglês",
-    "Download in PDF": "Baixar em PDF",
-    "Icons by": "Ícones por",
-    "About me": {
-      "Title": "Sobre mim",
-      "Paragraph1": "Sou um **Engenheiro de Software** com mais de 4 anos de experiência construindo sistemas escaláveis com tecnologias como Node.js, React, TypeScript e AWS.",
-      "Paragraph2": "Além disso, tenho experiência com **comunidades tech** e **produção de conteúdo**. Sou fundador do [@Projeto_Hanna](https://linktr.ee/projeto_hanna) e palestrante nas horas vagas."
-    },
-    "Projects": {
-      "Title": "Projetos",
-      "Paragraph": "Destaques de aplicações práticas importantes na minha carreira"
-    },
-    "Skills": {
-      "Title": "Habilidades",
-      "Paragraph": "Linguagens, tecnologias, frameworks, bibliotecas e outras habilidades que mais utilizo no dia-a-dia como programador"
-    },
-    "Contact": "Contato",
-    "Experience": {
-      "Title": "Experiência",
-      "Works": {
-        "Description": "Experiências de trabalho que tive"
-      },
-      "Courses": {
-        "Description": "Cursos e graduações importantes que fiz"
-      },
-      "Talks": {
-        "Description": "Algumas palestras que apresentei"
-      },
-      "Events": {
-        "Description": "Eventos que organizei"
-      }
-    },
-    "Resume": "Currículo"
+  "Projects": {
+    "Eyebrow": "02 // PROJETOS",
+    "Title": "Projetos em Destaque",
+    "Subtitle": "Aplicações em produção, ecossistemas de comunidade e ferramentas de software que refletem minha experiência prática.",
+    "ViewAll": "Ver todos os projetos",
+    "Demo": "Acessar",
+    "Code": "GitHub",
+    "Details": "Ver detalhes",
+    "CloseModal": "Fechar detalhes do projeto",
+    "StackLabel": "Tecnologias",
+    "Page": {
+      "BreadcrumbHome": "Início",
+      "BreadcrumbCurrent": "Projetos",
+      "Title": "Todos os Projetos",
+      "Subtitle": "Aplicações em produção, ecossistemas de comunidade e ferramentas de software que refletem minha experiência prática.",
+      "SearchPlaceholder": "Buscar projetos...",
+      "AllCategories": "Todos",
+      "EmptyState": "Nenhum projeto encontrado para os filtros selecionados.",
+      "ClearFilters": "Limpar filtros"
+    }
   },
-  "Footer": {
-    "Made with": "Feito com",
-    "by": "por"
+  "Experience": {
+    "Eyebrow": "03 // CARREIRA",
+    "Title": "Experiência & Formação",
+    "Subtitle": "Minha trajetória no mundo da tecnologia, investindo na minha formação, construindo soluções digitais e liderando iniciativas de comunidade.",
+    "WorkTitle": "Experiência Profissional",
+    "EducationTitle": "Formação & Certificações",
+    "ViewCertificate": "Ver certificado",
+    "ExpandDetails": "Mostrar detalhes",
+    "CollapseDetails": "Ocultar detalhes"
+  },
+  "Events": {
+    "Eyebrow": "04 // COMUNIDADE & PALCO",
+    "Title": "Palestras & Eventos",
+    "Subtitle": "Participações como palestrante, host e organizador em conferências de tecnologia e segurança, além de eventos de comunidades.",
+    "ViewAll": "Explorar todas as participações",
+    "RoleLabels": {
+      "speaker": "Palestrante",
+      "host": "Host",
+      "organizer": "Organizador"
+    },
+    "ActionLabels": {
+      "video": "Assistir",
+      "slides": "Ver slides",
+      "post": "Ver publicação",
+      "event": "Ver evento",
+      "credential": "Ver credencial"
+    },
+    "Page": {
+      "BreadcrumbHome": "Início",
+      "BreadcrumbCurrent": "Eventos & Palestras",
+      "Title": "Palestras, Host & Eventos",
+      "Subtitle": "Participações como palestrante, host e organizador em conferências de tecnologia e segurança, além de eventos de comunidades.",
+      "SearchPlaceholder": "Buscar eventos...",
+      "AllRoles": "Todos",
+      "EmptyState": "Nenhuma participação encontrada para os filtros selecionados.",
+      "ClearFilters": "Limpar filtros"
+    }
+  },
+  "Skills": {
+    "Eyebrow": "05 // STACK TÉCNICA",
+    "Title": "Habilidades",
+    "Subtitle": "Tecnologias, ferramentas e plataformas que utilizo no dia a dia no desenvolvimento de software e sistemas.",
+    "CoreLabel": "Core Stack"
+  },
+  "Contact": {
+    "Eyebrow": "06 // CONTATO & CURRÍCULO",
+    "Title": "Vamos conversar",
+    "Subtitle": "Aberto a oportunidades em engenharia de software, convites para eventos e troca de ideias sobre novos projetos.",
+    "ResumeTitle": "Currículo",
+    "DownloadPt": "Baixar CV (Português)",
+    "DownloadEn": "Baixar CV (Inglês)",
+    "DirectContact": "Meios de Contato",
+    "Copy": "Copiar",
+    "CopyEmail": "Copiar e-mail",
+    "CopyDiscord": "Copiar Discord",
+    "Copied": "Copiado!"
+  },
+  "NotFound": {
+    "Eyebrow": "ERRO 404",
+    "Title": "Página não encontrada",
+    "Description": "A página que você procura não existe ou foi movida para outro endereço.",
+    "BackHome": "Voltar para o início"
   }
 }

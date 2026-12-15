@@ -1,7 +1,7 @@
 const createNextIntlPlugin = require("next-intl/plugin");
 const path = require("path");
 
-const withNextIntl = createNextIntlPlugin("./src/i18n.ts");
+const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 const isProd = process.env.NODE_ENV === "production";
 
@@ -57,6 +57,9 @@ const securityHeaders = [
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
+  images: {
+    formats: ["image/avif", "image/webp"],
+  },
   turbopack: {
     root: path.join(__dirname),
   },
