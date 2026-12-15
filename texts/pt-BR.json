@@ -97,7 +97,9 @@
     "Eyebrow": "05 // STACK TÉCNICA",
     "Title": "Habilidades",
     "Subtitle": "Tecnologias, ferramentas e plataformas que utilizo no dia a dia no desenvolvimento de software e sistemas.",
-    "CoreLabel": "Core Stack"
+    "CoreLabel": "Core Stack",
+    "PrevCategories": "Rolar categorias para a esquerda",
+    "NextCategories": "Rolar categorias para a direita"
   },
   "Contact": {
     "Eyebrow": "06 // CONTATO & CURRÍCULO",

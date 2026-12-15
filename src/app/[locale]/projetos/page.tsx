@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import { FaChevronRight } from "react-icons/fa6";
 import { Link } from "../../../i18n/navigation";
 import { projects } from "../../../data/projects";
@@ -62,7 +62,6 @@ export default async function ProjectsPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  setRequestLocale(locale);
   const t = await getTranslations("Projects");
 
   return (

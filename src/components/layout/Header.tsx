@@ -28,7 +28,7 @@ export async function Header() {
             alt={t("LogoAlt")}
             width={36}
             height={36}
-            priority
+            loading="eager"
             className="h-9 w-9 object-contain"
           />
         </Link>

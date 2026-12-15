@@ -9,7 +9,7 @@ import { EventCard } from "../components/events/EventCard";
 export async function EventsHighlightSection() {
   const t = await getTranslations("Events");
   const locale = (await getLocale()) as Locale;
-  const featured = getFeaturedEvents(locale);
+  const featured = getFeaturedEvents(locale).slice(0, 3);
 
   return (
     <section

@@ -1,6 +1,15 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-primary: #dc2626;
+  --color-brand-secondary: #b91c1c;
+  --color-brand-accent: #ef4444;
+  --color-brand-bg: #0c0c0e;
+  --color-brand-surface: #141418;
+  --color-brand-elevated: #1a1a20;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
 
 :root {
   --bg-canvas: #0c0c0e;
@@ -27,6 +36,13 @@ body {
   overflow-x: clip;
 }
 
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
 ::selection {
   background-color: rgba(220, 38, 38, 0.35);
   color: #ffffff;
@@ -47,4 +63,15 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--brand-primary);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }

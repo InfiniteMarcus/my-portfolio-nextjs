@@ -101,7 +101,7 @@ export async function HeroSection() {
               src="/images/photo.jpg"
               alt={t("PhotoAlt")}
               fill
-              priority
+              preload
               sizes="(max-width: 640px) 256px, (max-width: 1024px) 288px, 360px"
               className="object-cover"
             />

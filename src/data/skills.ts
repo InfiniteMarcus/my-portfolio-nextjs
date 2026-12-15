@@ -21,37 +21,45 @@ export function sortSkills(items: SkillItem[]): SkillItem[] {
 
 export const skillCategories: SkillCategory[] = [
   {
+    id: "languages",
+    title: {
+      pt: "Linguagens",
+      en: "Languages",
+    },
+    items: [
+      { name: "TypeScript", core: true },
+      { name: "JavaScript", core: true },
+      { name: "Python" },
+      { name: "C/C++" },
+      { name: "GDScript" },
+    ],
+  },
+  {
     id: "backend",
     title: {
       pt: "Backend & APIs",
       en: "Backend & APIs",
     },
     items: [
-      { name: "TypeScript", core: true },
       { name: "Node.js", core: true },
       { name: "REST APIs", core: true },
-      { name: "Discord API", core: true },
-      { name: "Discord.js" },
+      { name: "Payload CMS", core: true },
       { name: "Express.js" },
       { name: "Nest.js" },
       { name: "Fastify" },
       { name: "Socket.IO" },
       { name: "Prisma" },
-      { name: "Clean Architecture" },
-      { name: "Unit Testing" },
-      { name: "Python" },
     ],
   },
   {
     id: "frontend",
     title: {
-      pt: "Frontend",
-      en: "Frontend",
+      pt: "Frontend & Mobile/Desktop",
+      en: "Frontend & Mobile/Desktop",
     },
     items: [
       { name: "React.js", core: true },
       { name: "Next.js", core: true },
-      { name: "JavaScript", core: true },
       { name: "Tailwind CSS" },
       { name: "Vite" },
       { name: "Electron" },
@@ -61,10 +69,10 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    id: "cloud",
+    id: "aws",
     title: {
-      pt: "Cloud, Infra & Segurança",
-      en: "Cloud, Infra & Security",
+      pt: "AWS & Serverless",
+      en: "AWS & Serverless",
     },
     items: [
       { name: "AWS", core: true },
@@ -73,14 +81,36 @@ export const skillCategories: SkillCategory[] = [
       { name: "AWS SQS", core: true },
       { name: "AWS CloudWatch" },
       { name: "AWS RDS" },
+    ],
+  },
+  {
+    id: "cloud",
+    title: {
+      pt: "Cloud, Infra & Tooling",
+      en: "Cloud, Infra & Tooling",
+    },
+    items: [
+      { name: "Docker", core: true },
+      { name: "Git", core: true },
       { name: "Vercel", core: true },
       { name: "Oracle Cloud" },
       { name: "Google Cloud" },
       { name: "Render" },
-      { name: "AppSec" },
-      { name: "Docker", core: true },
-      { name: "Git", core: true },
       { name: "Turborepo" },
+    ],
+  },
+  {
+    id: "architecture",
+    title: {
+      pt: "Arquitetura, Testes & Segurança",
+      en: "Architecture, Testing & Security",
+    },
+    items: [
+      { name: "Clean Architecture" },
+      { name: "Unit Testing" },
+      { name: "Vitest" },
+      { name: "Jest" },
+      { name: "AppSec" },
     ],
   },
   {
@@ -119,16 +149,15 @@ export const skillCategories: SkillCategory[] = [
   {
     id: "other",
     title: {
-      pt: "Outros",
-      en: "Other",
+      pt: "Bots, Games & Hardware",
+      en: "Bots, Games & Hardware",
     },
     items: [
+      { name: "Discord API", core: true },
       { name: "Godot Engine", core: true },
-      { name: "GDScript" },
+      { name: "Discord.js" },
       { name: "Arduino" },
-      { name: "C/C++" },
       { name: "LaTeX" },
-      { name: "Payload CMS", core: true },
     ],
   },
 ];

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import { routing } from "../../i18n/routing";
 import { Header } from "../../components/layout/Header";
@@ -133,8 +133,6 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) {
     notFound();
   }
-
-  setRequestLocale(locale);
 
   const tHeader = await getTranslations("Header");
   const htmlLang = locale === "pt" ? "pt-BR" : "en-US";

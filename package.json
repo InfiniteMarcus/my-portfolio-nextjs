@@ -12,21 +12,21 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "next": "^15.5.29",
-    "next-intl": "^4.3",
+    "next": "16.5.1",
+    "next-intl": "4.17.3",
     "react": "^19.2.9",
     "react-dom": "^19.2.9",
     "react-icons": "^5.7.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.31.0",
-    "@next/eslint-plugin-next": "^15.4.3",
+    "@next/eslint-plugin-next": "16.5.1",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "24.6",
-    "@types/react": "^19.2.0",
+    "@types/react": "19.3.4",
     "@types/react-dom": "^19.2.0",
-    "@typescript-eslint/eslint-plugin": "^8.38",
-    "@typescript-eslint/parser": "^8.38",
-    "autoprefixer": "^10.6.1",
+    "@typescript-eslint/eslint-plugin": "8.76.0",
+    "@typescript-eslint/parser": "8.76.0",
     "eslint": "^9.31",
     "eslint-config-next": "^16.0.7",
     "eslint-config-prettier": "^10.1",
@@ -36,9 +36,9 @@
     "eslint-plugin-react": "^7.37.5",
     "globals": "^16.3.0",
     "postcss": "^8.5.28",
-    "prettier": "^3.6.2",
-    "tailwindcss": "^3.4.19",
+    "prettier": "3.10.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^5.8",
-    "typescript-eslint": "^8.38.0"
+    "typescript-eslint": "8.76.0"
   }
 }

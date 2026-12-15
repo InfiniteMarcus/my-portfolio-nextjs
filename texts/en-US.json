@@ -97,7 +97,9 @@
     "Eyebrow": "05 // TECH STACK",
     "Title": "Skills",
     "Subtitle": "Technologies, tools, and platforms I use in my daily work with software and systems.",
-    "CoreLabel": "Core Stack"
+    "CoreLabel": "Core Stack",
+    "PrevCategories": "Scroll categories left",
+    "NextCategories": "Scroll categories right"
   },
   "Contact": {
     "Eyebrow": "06 // CONTACT & RESUME",
